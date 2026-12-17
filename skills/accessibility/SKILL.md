@@ -1,6 +1,6 @@
 ---
 name: accessibility
-description: Design, implement, and audit accessible UI to WCAG 2.2 Level AA across Web, iOS, and Android — semantic ARIA roles and labels, accessibility traits and hints, focus management, contrast, target size, and screen-reader support. Use when building or auditing UI for accessibility compliance, keyboard navigation, or screen-reader support.
+description: "Проєктування, розробка та перевірка інтерфейсів для сайтів (Web) і мобільних застосунків (iOS, Android), щоб ними могли зручно користуватися всі люди — зокрема ті, хто користується екранними дикторами або керує лише клавіатурою (за стандартом WCAG 2.2: контраст, розмір кнопок, підписи, фокус). Використовуйте під час створення або перевірки UI."
 metadata:
   origin: ECC
 ---

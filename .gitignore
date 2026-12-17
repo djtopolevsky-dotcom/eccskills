@@ -108,3 +108,7 @@ ecc2/target/
 assets/images/security/badrudi-exploit.mp4
 
 .aider*
+
+# Local staging inbox for downloaded skill archives
+_inbox/
+
